@@ -23,6 +23,12 @@ What a token is, and which of Anthropic's three families of models to use for wh
 1. [Token](notes/token.md)
 2. [Claude Opus](notes/claude-opus.md)
 
+## Local models
+
+What a local model is, the tool that runs one, and when to run your own instead of calling Claude.
+
+1. [Ollama](notes/ollama.md)
+
 ## Checking AI's work
 
 What an eval is, the AI that grades another AI, and how to build your first set.
