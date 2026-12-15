@@ -27,7 +27,7 @@ typing commands ([IBM Technology, 1:31](https://www.youtube.com/watch?v=5RIOQuHO
 - **A local server other tools can call.** Every request goes to Ollama's server on your own machine, at port 11434
   ([IBM Technology, 5:02](https://www.youtube.com/watch?v=5RIOQuHOihY&t=302s)). So other software can use your model as if it were a service. The server can also run on
   another machine ([IBM Technology, 5:56](https://www.youtube.com/watch?v=5RIOQuHOihY&t=356s)).
-- **n8n can use it.** n8n has an Ollama chat model node, and one creator pulled DeepSeek R1 into it
+- **[n8n](n8n.md) can use it.** n8n has an Ollama chat model node, and one creator pulled DeepSeek R1 into it
   ([Nate Herk | AI Automation, 4:16](https://www.youtube.com/watch?v=MGaR7i35KhA&t=256s), [5:50](https://www.youtube.com/watch?v=MGaR7i35KhA&t=350s)).
 - **[Claude Code](claude-code.md) can use it.** A Better Stack presenter points Claude Code at Ollama by changing the
   address it sends requests to. It then runs on a local Gemma 4 and costs nothing

@@ -37,10 +37,10 @@ do instead ([Anthropic, 19:41](https://www.youtube.com/watch?v=6eBSHbLKuN0&t=118
 
 ## What it is not
 
-- **Not only for code.** It has built n8n workflows ([Nate Herk | AI Automation, 0:00](https://www.youtube.com/watch?v=B6k_vAjndMo&t=0s)). A speaker from Anthropic has it
+- **Not only for code.** It has built [n8n](n8n.md) workflows ([Nate Herk | AI Automation, 0:00](https://www.youtube.com/watch?v=B6k_vAjndMo&t=0s)). A speaker from Anthropic has it
   read the project history each Monday and report what they shipped ([Anthropic, 6:30](https://www.youtube.com/watch?v=6eBSHbLKuN0&t=390s)).
 - **Not always right.** It does not always follow its instructions ([Claude, 0:02](https://www.youtube.com/watch?v=IkaPHiMDazM&t=2s)).
-  Check what it made: Let Claude Code build n8n workflows.
+  Check what it made: [Let Claude Code build n8n workflows](claude-code-builds-n8n-workflows.md#check-its-work).
 
 ## Where to start
 
@@ -59,7 +59,7 @@ show what it does alone and where it needs your help ([Anthropic, 7:20](https://
 **Go further**
 
 - Lesser-known commands and settings: Settings to know.
-- Let it drive a browser: Automate a browser.
+- Let it drive a browser: [Automate a browser](automate-a-browser.md).
 - Carry a long session into a fresh one: Handoff and compaction.
 - Two logins on one machine: Two Claude accounts.
 

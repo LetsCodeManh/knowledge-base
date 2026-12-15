@@ -29,6 +29,16 @@ What a local model is, the tool that runs one, and when to run your own instead 
 
 1. [Ollama](notes/ollama.md)
 
+## n8n with Claude Code
+
+What n8n is, your first workflow and agent in it, how to have Claude Code build them, and when to use which.
+
+1. [n8n](notes/n8n.md)
+2. [Your first n8n workflow](notes/first-n8n-workflow.md)
+3. [Your first AI agent in n8n](notes/first-ai-agent-in-n8n.md)
+4. [Let Claude Code build n8n workflows](notes/claude-code-builds-n8n-workflows.md)
+5. [n8n or Claude Code for an automation?](notes/n8n-or-claude-code.md)
+
 ## Checking AI's work
 
 What an eval is, the AI that grades another AI, and how to build your first set.

@@ -31,9 +31,9 @@ This loop is often called ReAct: reason, act, look at the result, repeat ([Annie
 
 ## A small example
 
-In n8n, the AI Agent node is a model with memory and tools. Asked "is the internet up?", it
+In [n8n](n8n.md), the AI Agent node is a model with memory and tools. Asked "is the internet up?", it
 chose to run its ping tools ([NetworkChuck, 24:52](https://www.youtube.com/watch?v=ONgECvZNI3o&t=1492s), [25:45](https://www.youtube.com/watch?v=ONgECvZNI3o&t=1545s)). Build one:
-Your first AI agent in n8n.
+[Your first AI agent in n8n](first-ai-agent-in-n8n.md).
 
 ## Real agents
 
@@ -57,7 +57,7 @@ An agent that reads outside content can be tricked by instructions hidden in it:
 **Pick the approach**
 
 - An agent decides when to stop; a fixed chain of steps does not: Agent or workflow? ([Matt Pocock, 3:57](https://www.youtube.com/watch?v=AtYtuVTZCQU&t=237s)).
-- Act or recall: RAG ([IBM Technology, 1:59](https://www.youtube.com/watch?v=7HSSR1n8dgc&t=119s)).
+- Act or recall: [RAG](rag.md#act-or-recall) ([IBM Technology, 1:59](https://www.youtube.com/watch?v=7HSSR1n8dgc&t=119s)).
 
 **Run one**
 
